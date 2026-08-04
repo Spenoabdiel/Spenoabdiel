@@ -18,7 +18,7 @@ Deployed and configured a Wazuh SIEM environment using VirtualBox.
 Implemented File Integrity Monitoring, analyzed security events, and
 created a custom rule to detect repeated SSH authentication failures.
 
-[View Project](ENLACE-DEL-REPOSITORIO)
+[View Project](https://github.com/Spenoabdiel/wazuh-siem-security-lab)
 
 ### Microsoft Sentinel Detection Lab
 
