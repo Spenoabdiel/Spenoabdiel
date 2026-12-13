@@ -8,7 +8,8 @@ threat detection, incident investigation, and security automation.
 - CompTIA Security+
 - Microsoft Azure Fundamentals AZ-900
 - AWS Certified Cloud Practitioner
-- CompTIA CySA+ — In Progress
+- CompTIA CySA+
+- CompTIA CSAP
 
 ## Featured Cybersecurity Projects
 
